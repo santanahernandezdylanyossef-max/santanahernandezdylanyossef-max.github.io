@@ -63,7 +63,7 @@ body{
     border: none;
     padding: 22px 199px;
     font-weight: bold;
-    bottom: 40px;
+    bottom: 20px;
     margin-left: 40px;
     transition: all 200ms ease;
 }
@@ -79,7 +79,7 @@ body{
     border: none;
     padding: 22px 187.5px;
     font-weight: bold;
-    bottom: 40px;
+    bottom: 20px;
     margin-left: 40px;
     transition: all 200ms ease;
 }
@@ -95,7 +95,7 @@ body{
     border: none;
     padding: 22px 194px;
     font-weight: bold;
-    bottom: 40px;
+    bottom: 20px;
     margin-left: 40px;
     transition: all 200ms ease;
 }
