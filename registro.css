@@ -1,0 +1,43 @@
+body{
+    background-color: rgba(74, 255, 255, 0.84);
+}
+
+div{
+    margin-top: 80px;
+    text-align: center;
+    border: solid;
+    border-color: aliceblue;
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin-left: 550px;
+    margin-right: 550px;
+    padding-bottom: 50px;
+    padding-top: 40px;
+}
+.atras {
+    background-color:#4a12a3;
+    border-radius: 5px;
+    font-size: 30px;
+    color: white;
+    margin: 30px;
+    margin-top: -180px;
+    text-decoration: none;
+}
+.usuario{
+    margin-left: 17%;
+}
+.password{
+    margin-left: 14%;
+}
+.pass{
+    margin-left: 0%;
+}
+
+.pago{
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.edad{
+    margin-left: 20%;
+}

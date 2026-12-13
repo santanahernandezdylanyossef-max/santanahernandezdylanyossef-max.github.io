@@ -1,0 +1,129 @@
+body{
+    margin: 0%;
+}
+
+.perfil {
+    margin-right: 50px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.princi{
+    display: flex;
+}
+
+.descr{
+    background-color: #f6d6ff;
+    border: solid;
+    border-color: #6a1aea;
+    width: 900px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+.show {
+    height: 500px;
+    width: 500px;
+    margin-left: 40px;
+    margin-top: 50px;
+    box-shadow: 0px 0px 30px;
+}
+
+.up {
+    background-color: black;
+    padding: 10px;
+}
+
+.descrdiv{
+    background-color: #ba7eff;
+    padding: 0.05%;
+}
+
+.descrdiv2{
+    text-align: justify;
+    font-size: 20px;
+    text-indent: 40px;
+    background-color: #f6d6ff;
+}
+
+.atras {
+    background-color:#4a12a3;
+    border-radius: 5px;
+    font-size: 30px;
+    color: white;
+    margin: 30px;
+    text-decoration: none;
+}
+
+.boton {
+    position: absolute;
+    background: #6a1aea;
+    color: white;
+    border: none;
+    padding: 22px 199px;
+    font-weight: bold;
+    bottom: 40px;
+    margin-left: 40px;
+    transition: all 200ms ease;
+}
+
+.boton:hover {
+    background: #4a12a3;
+}
+
+.botonmil {
+    position: absolute;
+    background: #6a1aea;
+    color: white;
+    border: none;
+    padding: 22px 187.5px;
+    font-weight: bold;
+    bottom: 40px;
+    margin-left: 40px;
+    transition: all 200ms ease;
+}
+
+.botonmil:hover {
+    background: #4a12a3;
+}
+
+.botoncent{
+    position: absolute;
+    background: #6a1aea;
+    color: white;
+    border: none;
+    padding: 22px 194px;
+    font-weight: bold;
+    bottom: 40px;
+    margin-left: 40px;
+    transition: all 200ms ease;
+}
+
+.botoncent:hover {
+    background: #4a12a3;
+}
+
+.pag > img{
+    color: black;
+    margin-left: 40px;
+    box-shadow: 0px 0px 30px;
+    width: 143px;
+    height: 143px;
+    transition: all 400ms ease;
+}
+
+.pag > img:hover{
+    margin-top: -27px;
+    padding-right: 0px;
+    width: 170px;
+    height: 170px;
+    box-shadow: 0px 25px 40px;
+}
+
+footer{
+  padding-inline: initial;
+  text-align: center;
+  padding-top: 12%;
+  margin-bottom: 12px;
+}
